@@ -1,0 +1,8 @@
+{
+  "name": "speckit-soccer-analysis",
+  "private": false,
+  "workspaces": [
+    "apps/*",
+    "shared"
+  ]
+}
